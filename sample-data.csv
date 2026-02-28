@@ -1,0 +1,11 @@
+Name,Category,Quantity,Price,Cost,Reorder Level,Supplier
+Wireless Mouse,Electronics,45,29.99,15.00,10,TechSupply Co
+Laptop Stand,Electronics,23,49.99,25.00,5,OfficeGear Inc
+Coffee Mug,Kitchen,67,12.99,5.00,15,HomeGoods Ltd
+Notebook A4,Stationery,120,4.99,2.00,30,PaperWorld
+USB Cable,Electronics,89,9.99,3.50,20,TechSupply Co
+Water Bottle,Kitchen,34,19.99,8.00,10,HomeGoods Ltd
+Desk Lamp,Electronics,18,39.99,20.00,5,LightingPro
+Pen Set,Stationery,156,7.99,3.00,40,PaperWorld
+Phone Case,Electronics,42,14.99,6.00,15,TechSupply Co
+Backpack,Accessories,28,59.99,30.00,8,BagMasters

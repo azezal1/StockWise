@@ -1,0 +1,252 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║   ███████╗████████╗ ██████╗  ██████╗██╗  ██╗██╗    ██╗██╗███████╗███████╗  ║
+║   ██╔════╝╚══██╔══╝██╔═══██╗██╔════╝██║ ██╔╝██║    ██║██║██╔════╝██╔════╝  ║
+║   ███████╗   ██║   ██║   ██║██║     █████╔╝ ██║ █╗ ██║██║███████╗█████╗    ║
+║   ╚════██║   ██║   ██║   ██║██║     ██╔═██╗ ██║███╗██║██║╚════██║██╔══╝    ║
+║   ███████║   ██║   ╚██████╔╝╚██████╗██║  ██╗╚███╔███╔╝██║███████║███████╗  ║
+║   ╚══════╝   ╚═╝    ╚═════╝  ╚═════╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝╚══════╝╚══════╝  ║
+║                                                                              ║
+║              Smart Inventory Management with AI-Powered Insights            ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+PROJECT STRUCTURE
+═════════════════
+
+stockwise/
+│
+├── 📁 src/
+│   ├── 📁 components/          # React UI Components
+│   │   ├── Header.jsx          # Navigation header
+│   │   ├── Dashboard.jsx       # Main dashboard with metrics & charts
+│   │   ├── StockManagement.jsx # Product CRUD operations
+│   │   ├── SalesManagement.jsx # Sales recording & history
+│   │   ├── Analytics.jsx       # AI-powered insights
+│   │   ├── Catalogue.jsx       # Customer-facing product gallery
+│   │   └── Settings.jsx        # App configuration
+│   │
+│   ├── 📁 utils/
+│   │   ├── storage.js          # LocalStorage wrapper
+│   │   └── ai.js              # Claude API integration
+│   │
+│   ├── App.jsx                 # Main application component
+│   ├── main.jsx                # Application entry point
+│   └── index.css               # Global styles
+│
+├── 📄 index.html               # HTML template
+├── 📄 package.json             # Dependencies & scripts
+├── 📄 vite.config.js           # Build configuration
+│
+├── 📊 sample-data.csv          # Sample products for testing
+│
+├── 🚀 install.bat              # Windows installation script
+├── 🚀 start.bat                # Windows start script
+│
+└── 📚 Documentation/
+    ├── GET_STARTED.md          # Quick start guide
+    ├── README.md               # Main documentation
+    ├── QUICKSTART.md           # 5-minute setup guide
+    ├── FEATURES.md             # Complete feature list
+    ├── DEPLOYMENT.md           # Production deployment
+    ├── TROUBLESHOOTING.md      # Common issues & solutions
+    ├── PROJECT_SUMMARY.md      # Technical overview
+    └── DOCUMENTATION_INDEX.md  # Documentation navigator
+
+
+CORE FEATURES
+═════════════
+
+📦 STOCK MANAGEMENT
+   ├── Add/Edit/Delete products
+   ├── Real-time inventory tracking
+   ├── CSV import/export
+   ├── Stock adjustment logs
+   ├── Color-coded stock status
+   └── Search & filter
+
+💰 SALES MANAGEMENT
+   ├── Quick sales entry
+   ├── Automatic stock deduction
+   ├── Sales history with filters
+   ├── Multiple payment methods
+   ├── Return/refund handling
+   └── Sales reports export
+
+🤖 AI-POWERED ANALYTICS
+   ├── Low stock alerts with reorder suggestions
+   ├── Best-selling products identification
+   ├── Slow-moving inventory detection
+   ├── Sales trend analysis
+   ├── Demand forecasting
+   ├── Profitability analysis
+   └── Smart recommendations
+
+🛍️ CUSTOMER CATALOGUE
+   ├── Responsive product gallery
+   ├── Category filtering
+   ├── Product search
+   ├── Detailed product views
+   ├── Share functionality
+   └── Mobile-optimized
+
+📊 DASHBOARD & REPORTING
+   ├── Real-time key metrics
+   ├── Visual charts & graphs
+   ├── Sales trends visualization
+   ├── Top products analysis
+   └── Export capabilities
+
+
+TECHNOLOGY STACK
+════════════════
+
+Frontend:        React 18.3.1
+Build Tool:      Vite 5.0
+Charts:          Recharts 2.10.3
+Icons:           Lucide React 0.344.0
+Date Utils:      date-fns 3.0.0
+Storage:         LocalStorage API
+AI:              Claude API (Anthropic)
+Styling:         Custom CSS with CSS Variables
+
+
+QUICK START
+═══════════
+
+1. Install Dependencies:
+   npm install
+
+2. Start Development Server:
+   npm run dev
+
+3. Open Browser:
+   http://localhost:5173
+
+4. Load Sample Data:
+   Import sample-data.csv in Stock Management
+
+5. Configure AI (Optional):
+   Add Claude API key in Settings
+
+
+KEY BENEFITS
+════════════
+
+✅ No Backend Required      - Fully client-side application
+✅ AI-Powered Insights      - Intelligent business recommendations
+✅ Privacy-First            - All data stored locally
+✅ Mobile-Friendly          - Works on all devices
+✅ Easy to Use              - Intuitive interface
+✅ Free to Use              - No subscription fees
+✅ Production Ready         - Deploy anywhere
+✅ Comprehensive Docs       - Extensive documentation
+
+
+DEPLOYMENT OPTIONS
+══════════════════
+
+• Netlify (Recommended)     - Free, easy deployment
+• Vercel                    - Fast, global CDN
+• GitHub Pages              - Free hosting
+• Traditional Hosting       - Any web server
+• Docker                    - Containerized deployment
+
+
+DOCUMENTATION GUIDE
+═══════════════════
+
+📖 For First-Time Users:
+   → Start with GET_STARTED.md
+   → Then read QUICKSTART.md
+   → Explore FEATURES.md
+
+🔧 For Administrators:
+   → Read DEPLOYMENT.md
+   → Keep TROUBLESHOOTING.md handy
+
+💻 For Developers:
+   → Review PROJECT_SUMMARY.md
+   → Check README.md for tech details
+
+🗺️ For Navigation:
+   → Use DOCUMENTATION_INDEX.md
+
+
+DATA MODELS
+═══════════
+
+Product:
+  • id, name, category
+  • quantity, price, cost
+  • reorder_level, supplier
+  • image_url, timestamps
+
+Sale:
+  • id, product_id
+  • quantity_sold, sale_price
+  • payment_method, customer_info
+  • timestamp
+
+Stock Adjustment:
+  • id, product_id
+  • quantity_change, reason
+  • timestamp
+
+
+COMMANDS
+════════
+
+npm install          Install dependencies
+npm run dev          Start development server
+npm run build        Build for production
+npm run preview      Preview production build
+
+
+SUPPORT & HELP
+══════════════
+
+📚 Documentation:     See all .md files
+🔧 Troubleshooting:   TROUBLESHOOTING.md
+🚀 Quick Start:       GET_STARTED.md
+📖 Full Guide:        README.md
+🗺️ Navigation:        DOCUMENTATION_INDEX.md
+
+
+PROJECT STATUS
+══════════════
+
+✅ All Core Features Implemented
+✅ AI Integration Complete
+✅ Responsive Design Ready
+✅ Production Ready
+✅ Fully Documented
+✅ No Known Issues
+
+
+VERSION INFORMATION
+═══════════════════
+
+Version:             1.0.0
+Release Date:        December 2025
+License:             MIT
+Node.js Required:    16+
+Browser Support:     Modern browsers (Chrome, Firefox, Safari, Edge)
+
+
+CONTACT & RESOURCES
+═══════════════════
+
+Claude API:          https://console.anthropic.com/
+Node.js:             https://nodejs.org/
+React:               https://react.dev/
+Vite:                https://vitejs.dev/
+
+
+═══════════════════════════════════════════════════════════════════════════════
+
+                    🚀 StockWise - Ready to Deploy! 🚀
+
+        Empowering shopkeepers with intelligent inventory management
+
+═══════════════════════════════════════════════════════════════════════════════

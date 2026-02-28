@@ -1,0 +1,43 @@
+version: '3.8'
+
+services:
+  api:
+    build: .
+    container_name: stockwise-api
+    ports:
+      - "5000:5000"
+    environment:
+      - NODE_ENV=production
+      - PORT=5000
+      - MONGODB_URI=mongodb://mongo:27017/stockwise
+      - JWT_SECRET=${JWT_SECRET}
+      - JWT_EXPIRE=7d
+      - JWT_REFRESH_SECRET=${JWT_REFRESH_SECRET}
+      - JWT_REFRESH_EXPIRE=30d
+      - FRONTEND_URL=${FRONTEND_URL}
+      - MAX_FILE_SIZE=5242880
+    depends_on:
+      - mongo
+    volumes:
+      - ./uploads:/app/uploads
+    restart: unless-stopped
+    networks:
+      - stockwise-network
+
+  mongo:
+    image: mongo:6
+    container_name: stockwise-mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+    restart: unless-stopped
+    networks:
+      - stockwise-network
+
+volumes:
+  mongo-data:
+
+networks:
+  stockwise-network:
+    driver: bridge
